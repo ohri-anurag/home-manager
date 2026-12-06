@@ -4,6 +4,11 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
+# Start a fresh commit only if the current one already has changes.
+if [[ "$(jj log -r @ --no-graph -T 'empty')" != "true" ]]; then
+  jj new
+fi
+
 BASE="https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases"
 
 # 1. Fetch the latest version
