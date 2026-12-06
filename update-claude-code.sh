@@ -41,4 +41,4 @@ jj git push --bookmark main
 jj new
 
 home-manager expire-generations now
-nix-collect-garbage -d
+nix store gc
