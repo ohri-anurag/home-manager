@@ -23,11 +23,11 @@
       let
         claude-code = pkgs.stdenv.mkDerivation rec {
           name = "claude-code";
-          version = "2.1.337";
+          version = "2.1.346";
           src = builtins.fetchurl {
             # URL for checking latest version: https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/latest
             url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/${version}/linux-x64/claude";
-            sha256 = "sha256:10p2j24rm4qgw55vxnvakvwpparbxn79r7zkl1vp8r8r41sza0p1";
+            sha256 = "sha256:01hd48623dj3f6ki0868ka858n1j2pm493dvhma1lxbk3gnznvdp";
           };
 
           phases = [ "installPhase" ];
